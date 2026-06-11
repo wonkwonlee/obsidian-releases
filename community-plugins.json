@@ -32492,5 +32492,12 @@
     "author": "jaewone",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Link to headings, update aliases, and insert content from linked sections.",
     "repo": "jaewone/heading-autolink"
+  },
+  {
+    "id": "gotsaeng-os",
+    "name": "GotSaeng OS",
+    "author": "GotSaeng OS contributors",
+    "description": "Compile your local Markdown vault into a structured context pack for LLM-assisted workflows. Local-first, no telemetry, no cloud, no LLM API calls.",
+    "repo": "wonkwonlee/gotsaeng-os"
   }
 ]
